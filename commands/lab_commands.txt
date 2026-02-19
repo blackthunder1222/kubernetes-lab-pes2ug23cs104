@@ -1,0 +1,4 @@
+Kubernetes Lab 5 – Robots City
+SRN: PES2UG23CS104
+
+All commands executed during the lab:
